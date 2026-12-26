@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2e2a"/>
+      <stop offset="0.55" stop-color="#14524a"/>
+      <stop offset="1" stop-color="#8a5a12"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="540" fill="url(#g)"/>
+  <rect x="40" y="40" width="1000" height="460" fill="none" stroke="#e8b64c" stroke-width="4"/>
+  <text x="540" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="72" font-weight="bold" fill="#f5d98b">DESI HISTORY</text>
+  <text x="540" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" fill="#ffffff">Cinematic short-video template</text>
+  <text x="540" y="355" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#ffe9b0">Animated captions · Golden-teal grade · Year badges</text>
+  <text x="540" y="440" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#d8f3ee">Demo inside — Pro pack available</text>
+</svg>

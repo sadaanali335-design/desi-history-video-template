@@ -1,0 +1,16 @@
+{
+  "name": "desi-history-video-template-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Demo of a cinematic Desi history Shorts/Reels template built with Remotion",
+  "scripts": {
+    "studio": "remotion studio src/index.js",
+    "render": "remotion render src/index.js DemoScene out/demo.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.551"
+  }
+}

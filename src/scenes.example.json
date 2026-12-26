@@ -1,0 +1,21 @@
+{
+  "note": "Shape of one story in the Pro pack. Demo only - two sample scenes.",
+  "title": "Example history story",
+  "language": "ur",
+  "scenes": [
+    {
+      "image": "scene-1.jpg",
+      "yearBadge": "1540",
+      "caption": "Ek badshah ne apna takht kho diya.",
+      "highlightWords": ["takht"],
+      "durationSec": 6
+    },
+    {
+      "image": "scene-2.jpg",
+      "yearBadge": "1555",
+      "caption": "15 saal baad wo wapas lota.",
+      "highlightWords": ["15", "saal"],
+      "durationSec": 6
+    }
+  ]
+}
